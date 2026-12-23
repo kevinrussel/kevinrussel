@@ -1,18 +1,26 @@
-# 💫 About Me:
-🔭 I’m currently working on an asynchronous port scanner.<br>👯 I’m looking to collaborate on drone networking meshes.<br>🌱 I’m currently learning networking and asynchronous code.<br>⚡ Fun fact: I first learned how to code on my iPod.
+# Hi, I’m Kevin Russel
 
+I first learned to code on an iPod. These days I write software that lets me fly a drone by pinching two fingers together.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kevin-russel-904271169) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kevin.russel03@outlook.com) 
+I’m an Honours Computer Science student at **Western University**, graduating in May 2027. I spent 16 months at **Psycraft** building ROS tools and cloud infrastructure for robotics simulations.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![ROS](https://img.shields.io/badge/ros-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=kevinrussel&theme=panda&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=kevinrussel&theme=panda&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=kevinrussel&theme=panda&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## What I’m working on
 
----
-[![](https://komarev.com/ghpvc/?username=kevinrussel&icon=0&color=0)](https://visitcount.itsvg.in)
+**Drone networking** · If a ground station has only a few seconds to talk to a drone, can it retrieve survey data for a specific patch of land? For my honours thesis, I’m studying how to request data by location and whether nearby relays can help when packets get lost.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Project Pinpoint** · I co-lead a 15-student robotics team at Western’s [Computer Science Undergraduate Society](https://csus.csd.uwo.ca/). I coordinate the embedded software and mechanical work on a modular, 3D-printed motion platform.
+
+## Projects to explore
+
+| Project | What I built |
+| --- | --- |
+| [Hand gesture drone controller](https://github.com/kevinrussel/MediaPipe_HandTracking) | A webcam tracks the distance between my thumb and index finger. A [companion service](https://github.com/kevinrussel/dji_tello_drone) receives commands over UDP and controls a DJI Tello. |
+| [Autonomous drone navigation](https://github.com/kevinrussel/uav-visual-navigation) | A simulated PX4 drone that uses OpenCV to follow a visual landmark and find it again when it leaves the camera’s view. |
+| [USplat Engine](https://github.com/ejo6/USplat-Engine) | Our Hack Western team turned video into explorable 3D scenes using Gaussian splatting. I built the Chrome extension that opens a scene directly from YouTube. |
+| [gitai](https://github.com/kevinrussel/gitai) | A command-line tool that drafts a commit message from staged changes using a local model through Ollama. |
+
+## Let’s connect
+
+I’d love to hear from people working on drone networks, robotics simulation, or computer vision. I’m open to full-time robotics software roles starting **May 2027**.
+
+[LinkedIn](https://www.linkedin.com/in/kevinrussel/) · [Email](mailto:kevin.russel03@outlook.com)
